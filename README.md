@@ -1,3 +1,3 @@
 
-## An empty head is not really empty; it is stuffed with rubbish. Hence the difficulty of forcing anything into an empty head.
- #### — **Eric Hoffer**
+## Remain calm, serene, always in command of yourself. You will then find out how easy it is to get along.
+ #### — **Paramahansa Yogananda**
