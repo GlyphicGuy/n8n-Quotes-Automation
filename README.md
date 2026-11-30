@@ -1,3 +1,3 @@
 
-## Remain calm, serene, always in command of yourself. You will then find out how easy it is to get along.
- #### — **Paramahansa Yogananda**
+## First comes the shy wish. Then you must have the heart to have the dream. Then, you work, and work.
+ #### — **Estee Lauder**
