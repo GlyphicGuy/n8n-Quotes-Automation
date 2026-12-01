@@ -1,3 +1,3 @@
 
-## First comes the shy wish. Then you must have the heart to have the dream. Then, you work, and work.
- #### — **Estee Lauder**
+## How much pain they have cost us, the evils which have never happened.
+ #### — **Thomas Jefferson**
