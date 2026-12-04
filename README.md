@@ -1,3 +1,3 @@
 
-## Don't let someone elses. opinion become your reality.
- #### — **Les Brown**
+## Change is not a four letter word...but often your reaction to it is!
+ #### — **Jeffrey Gitomer**
