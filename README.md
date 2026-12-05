@@ -1,3 +1,3 @@
 
-## Change is not a four letter word...but often your reaction to it is!
- #### — **Jeffrey Gitomer**
+## Be brave. Take risks. Nothing can substitute experience.
+ #### — **Paulo Coelho**
