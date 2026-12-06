@@ -1,3 +1,3 @@
 
-## Be brave. Take risks. Nothing can substitute experience.
- #### — **Paulo Coelho**
+## If you believe you can, you can. If you believe you can't, then, well you can't.
+ #### — **Celestine Chua**
