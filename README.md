@@ -1,3 +1,3 @@
 
-## Time stays long enough for anyone who will use it.
- #### — **Leonardo da Vinci**
+## Be of good cheer about death, and know this of a truth, that no evil can happen to a good man, either in life or after death.
+ #### — **Socrates**
