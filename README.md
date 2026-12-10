@@ -1,3 +1,3 @@
 
-## Be of good cheer about death, and know this of a truth, that no evil can happen to a good man, either in life or after death.
- #### — **Socrates**
+## Happiness is the meaning and the purpose of life, the whole aim and end of human existence.
+ #### — **Aristotle**
