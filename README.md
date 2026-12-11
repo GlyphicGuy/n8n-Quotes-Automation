@@ -1,3 +1,3 @@
 
-## Happiness is the meaning and the purpose of life, the whole aim and end of human existence.
- #### — **Aristotle**
+## The sweetest pleasure arises from difficulties overcome.
+ #### — **Publilius Syrus**
