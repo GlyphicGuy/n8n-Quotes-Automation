@@ -1,3 +1,3 @@
 
-## The sweetest pleasure arises from difficulties overcome.
- #### — **Publilius Syrus**
+## Behind every beautiful thing, there's some kind of pain.
+ #### — **Bob Dylan**
