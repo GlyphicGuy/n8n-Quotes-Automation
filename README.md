@@ -1,3 +1,3 @@
 
-## Behind every beautiful thing, there's some kind of pain.
- #### — **Bob Dylan**
+## Cleverness is not wisdom.
+ #### — **Euripides**
