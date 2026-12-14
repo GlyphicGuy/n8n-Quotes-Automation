@@ -1,3 +1,3 @@
 
-## Cleverness is not wisdom.
- #### — **Euripides**
+## Focus is a matter of deciding what things you're not going to do.
+ #### — **John Carmack**
