@@ -1,3 +1,3 @@
 
-## Focus is a matter of deciding what things you're not going to do.
- #### — **John Carmack**
+## Today will never happen again. Don't waste it with a false start or no start at all.
+ #### — **Og Mandino**
