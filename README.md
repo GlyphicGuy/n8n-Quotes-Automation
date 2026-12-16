@@ -1,3 +1,3 @@
 
-## Today will never happen again. Don't waste it with a false start or no start at all.
- #### — **Og Mandino**
+## There are no ordinary moments.
+ #### — **Dan Millman**
