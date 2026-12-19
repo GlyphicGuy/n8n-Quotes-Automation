@@ -1,3 +1,3 @@
 
-## Stop wasting time defending your problems and work on addressing them instead.
- #### — **Celestine Chua**
+## How people treat you is their karma; how you react is yours.
+ #### — **Wayne Dyer**
