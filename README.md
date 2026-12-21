@@ -1,3 +1,3 @@
 
-## Employ your time in improving yourself by other men's writings, so that you shall gain easily what others have labored hard for.
- #### — **Socrates**
+## Words are like Leaves; and where they most abound, Much Fruit of Sense beneath is rarely found.
+ #### — **Alexander Pope**
