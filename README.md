@@ -1,3 +1,3 @@
 
-## Words are like Leaves; and where they most abound, Much Fruit of Sense beneath is rarely found.
- #### — **Alexander Pope**
+## Learning is a gift, even when pain is your teacher.
+ #### — **Michael Jordan**
