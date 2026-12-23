@@ -1,3 +1,3 @@
 
-## Learning is a gift, even when pain is your teacher.
- #### — **Michael Jordan**
+## The greatest treasures are those invisible to the eye but found by the heart.
+ #### — **Judy Garland**
