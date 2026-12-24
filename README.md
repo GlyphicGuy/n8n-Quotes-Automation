@@ -1,3 +1,3 @@
 
-## The greatest treasures are those invisible to the eye but found by the heart.
- #### — **Judy Garland**
+## Don't listen to the person who has the answers; listen to the person who has the questions.
+ #### — **Albert Einstein**
