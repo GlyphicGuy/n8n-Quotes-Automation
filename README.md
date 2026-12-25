@@ -1,3 +1,3 @@
 
-## Don't listen to the person who has the answers; listen to the person who has the questions.
- #### — **Albert Einstein**
+## Follow your instincts. That is where true wisdom manifests itself.
+ #### — **Oprah Winfrey**
