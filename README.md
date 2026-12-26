@@ -1,3 +1,3 @@
 
-## Follow your instincts. That is where true wisdom manifests itself.
- #### — **Oprah Winfrey**
+## Nature is pleased with simplicity. And nature is no dummy.
+ #### — **Isaac Newton**
