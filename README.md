@@ -1,3 +1,3 @@
 
-## Nature is pleased with simplicity. And nature is no dummy.
- #### — **Isaac Newton**
+## Don't take yourself too seriously, pretty soon you can find the humor in our everyday lives.
+ #### — **Betty White**
