@@ -1,3 +1,3 @@
 
-## Don't take yourself too seriously, pretty soon you can find the humor in our everyday lives.
- #### — **Betty White**
+## Try not to become a man of success, but rather try to become a man of value.
+ #### — **Albert Einstein**
