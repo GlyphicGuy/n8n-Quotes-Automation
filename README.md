@@ -1,3 +1,3 @@
 
-## Try not to become a man of success, but rather try to become a man of value.
- #### — **Albert Einstein**
+## Even if you stumble and fall down, it doesn't mean you've chosen the wrong path.
+ #### — **Zen Proverb**
