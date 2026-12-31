@@ -1,3 +1,3 @@
 
-## Even if you stumble and fall down, it doesn't mean you've chosen the wrong path.
- #### — **Zen Proverb**
+## Life without love is like a tree without blossoms or fruit.
+ #### — **Kahlil Gibran**
