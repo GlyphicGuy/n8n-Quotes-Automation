@@ -1,3 +1,3 @@
 
-## Life without love is like a tree without blossoms or fruit.
- #### — **Kahlil Gibran**
+## Don't Let Yesterday Take Up Too Much Of Today.
+ #### — **Will Rogers**
