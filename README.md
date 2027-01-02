@@ -1,3 +1,3 @@
 
-## Don't Let Yesterday Take Up Too Much Of Today.
- #### — **Will Rogers**
+## The hardest arithmetic to master is that which enables us to count our blessings.
+ #### — **Eric Hoffer**
